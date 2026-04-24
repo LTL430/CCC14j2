@@ -6,14 +6,14 @@ public class Main {
 		// TODO Auto-generated method stub
 		Scanner sc = new Scanner(System.in);
 		
-		int nVotes = sc.nextInt();
+
 		sc.nextLine(); // absorb the end of line character.
 		String votes = sc.nextLine();
 		
 		int aCount = 0;
 		int bCount = 0;
 		
-		for (int i=0;i<nVotes;i++) {
+		for (int i=0;i<votes.length();i++) {
 			char v = votes.charAt(i);
 			if (v=='A') {
 				aCount++;
